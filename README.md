@@ -1,23 +1,34 @@
-<img src="ProfileBackground.gif" alt="Background" width="864" heigth="360"/>
+<img src="ProfileBackground.gif" alt="Nasri Zerbeh Profile Banner" width="864" />
 
-#
-# ***Hi!👋🏻 My name is Nasri Zerbeh***
-### *I'm a junior backend developer learning about .NET...* 💻
-#
-### 🚀 ***My most advanced project at the moment is:***
-#### • 🎮 [*Adventure_Village_Estadistics*](https://github.com/NasriZerbeh/Adventure_Village_Estadisticas): *An administrative system of a non-real game. It was a project carried out in the 4th semester of my university.*
-#
-<!--
-**NasriZerbeh/NasriZerbeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi! I'm Nasri Zerbeh (`Aswager`)
 
-Here are some ideas to get you started:
+**Fullstack .NET 8+/9+ Developer (Backend-focused)** from Barquisimeto, Lara, Venezuela.  
+I build multi-tenant SaaS architectures, high-concurrency REST APIs, real-time web systems, and hardware-connected `.NET/C#` desktop software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Portfolio:** [tecnocats.com/portafolio-nasrizerbeh](https://www.tecnocats.com/portafolio-nasrizerbeh/)
+- **Live Project:** [NeoCharge Games / TecnoGames](https://www.tecnocats.com/games/)
+- **LinkedIn:** [linkedin.com/in/nasri-elias-zerbeh](https://www.linkedin.com/in/nasri-elias-zerbeh/)
+- **Email:** [zerbehnasrielias@gmail.com](mailto:zerbehnasrielias@gmail.com)
+
+---
+
+### Featured Systems & Experience
+
+- **LEsys — Fiscal Web Invoicing SaaS (`Serdimpre C.A.`, Oct 2024 – Jun 2026):** Multi-Tenant architecture, i18n, **-60% API response time** via Redis distributed cache + `Task.WhenAll`, PostgreSQL/LINQ optimization, SignalR, `IHostedService`/Hangfire.
+- **Snap360 — Hardware Control Software (`Two Millions Dreams`, Jun 2026 – Nov 2026):** Desktop `.NET/C#` MVP with bidirectional real-time peripheral communication and low-latency asynchronous workflows.
+- **NeoCharge & Novasplay:** Multi-tenant SaaS platform for digital top-up management and automated delivery.
+- **NeoCharge Games (TecnoGames):** Online multiplayer board games platform live at [`tecnocats.com/games`](https://www.tecnocats.com/games/).
+
+---
+
+### Core Stack
+
+- **Backend:** `.NET 8+/9+` · `C#` · `ASP.NET Core` · `Multi-Tenant` · `SignalR / WebSockets` · `Hangfire / IHostedService`
+- **Data & Caching:** `PostgreSQL` · `SQL Server` · `EF Core / LINQ` · `Redis`
+- **Frontend:** `Angular` · `TypeScript` · `Blazor / MudBlazor`
+- **Infrastructure:** `Docker` · `VPS (Hetzner / Contabo)` · `Cloudflare`
+
+### Education & Languages
+
+- **TSU en Informática** — Instituto Universitario Jesús Obrero (IUJO), Graduated 2025
+- **Languages:** Spanish (Native) · English (B1)

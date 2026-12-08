@@ -1,4 +1,8 @@
-<img src="ProfileBackground.gif" alt="Nasri Zerbeh Profile Banner" width="864" />
+<div align="center">
+
+[![Fullstack .NET 8+ Developer — Nasri Zerbeh](./assets/github-banner.png)](https://www.tecnocats.com/portafolio-nasrizerbeh/)
+
+</div>
 
 # Hi! I'm Nasri Zerbeh (`Aswager`)
 

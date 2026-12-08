@@ -4,7 +4,7 @@
 
 </div>
 
-# Hi! I'm Nasri Zerbeh (`Aswager`)
+# Hi! I'm Nasri Zerbeh
 
 **Fullstack .NET 8+ Developer (Backend-focused)** · Building since May 2023 · Barquisimeto, Lara, Venezuela.  
 I build multi-tenant SaaS architectures, high-concurrency REST APIs, real-time web systems, and hardware-connected `.NET/C#` desktop software.
